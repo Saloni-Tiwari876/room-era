@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Room-Era | Events & Premium Services</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/9f36b3c6f4.js" crossorigin="anonymous"></script>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;background:#fdfdfd}
+    .hero{
+      background:url('https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+      color:white;
+      padding:130px 0;
+      text-align:center;
+      position:relative;
+    }
+    .hero::after{
+      content:"";
+      position:absolute;
+      top:0;
+      left:0;
+      right:0;
+      bottom:0;
+      background:rgba(0,0,0,0.55);
+    }
+    .hero .content{position:relative;z-index:2}
+    .section-title{font-weight:700;margin-bottom:40px}
+    .event-block{margin-bottom:80px}
+    .event-block h2{margin-bottom:20px}
+    .service-card{background:#fff;border:none;border-radius:1rem;box-shadow:0 5px 20px rgba(0,0,0,0.08);padding:20px;transition:.3s;text-align:center;height:100%;}
+    .service-card img{width:100%;height:180px;object-fit:cover;border-radius:.8rem;margin-bottom:15px;}
+    .service-card:hover{transform:translateY(-8px);}
+    .icon-box{width:50px;height:50px;border-radius:50%;background:linear-gradient(90deg,#0d6efd,#0dcaf0);display:flex;align-items:center;justify-content:center;color:white;font-size:22px;margin:auto;margin-bottom:10px;}
+    .btn-primary-merge{background:linear-gradient(90deg,#0d6efd,#0dcaf0);border:none;color:#fff;font-weight:500}
+    .btn-primary-merge:hover{background:linear-gradient(90deg,#0b5ed7,#0aa2c0)}
+    footer{background:#f8f9fa}
+    .carousel-inner img{border-radius:1rem;height:300px;object-fit:cover;}
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Room-Era</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+      aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Overview</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+        <li class="nav-item"><a class="nav-link" href="events.html">Event</a></li>
+        <li class="nav-item"><a class="nav-link" href="extraservices.html">Extra Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contactus.html">Contact Us</a></li>
+        <li class="nav-item">
+          <a class="btn btn-primary ms-lg-3" href="booking.html" style="white-space: nowrap;">Book Now</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="content">
+    <h1 class="display-4 fw-bold">Events & Celebrations</h1>
+    <p class="lead">Creating unforgettable memories at Room-Era</p>
+  </div>
+</section>
+
+<!-- Events Section -->
+<section class="event-block container py-5">
+  <h2 class="section-title text-center">Our Events</h2>
+
+  <!-- Wedding Event -->
+  <div class="row align-items-center g-4 mb-5">
+    <div class="col-lg-6">
+      <div id="carouselWedding" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://th.bing.com/th/id/OIP.xIZispI4AQ9vhPgNVMAdxAHaD5?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" class="d-block w-100" alt="Wedding 1">
+          </div>
+          <div class="carousel-item">
+            <img src="https://www.venuewise.com/upload/venue/gallery/thumbnails/2025/01/27/screenshot_2025_01_27_152809_679783be2a53d.png" class="d-block w-100" alt="Wedding 2">
+          </div>
+          <div class="carousel-item">
+            <img src="https://www.jayrowden.com/wp-content/uploads/2018/04/05-33185-page/hotel-cafe-royal-wedding-42.jpg" class="d-block w-100" alt="Wedding 3">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselWedding" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselWedding" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <h3 class="fw-bold">Royal Weddings</h3>
+      <p class="text-muted">Celebrate your special day in grandeur with our luxurious banquet halls and stunning decorations. From floral themes to royal stage setups, we ensure your wedding is magical and unforgettable.</p>
+    </div>
+  </div>
+
+  <!-- Birthday Event -->
+  <div class="row align-items-center g-4 mb-5 flex-lg-row-reverse">
+    <div class="col-lg-6">
+      <div id="carouselBirthday" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.NLmnpGXWsMkgJfGAe0LC_QHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" class="d-block w-100" alt="Birthday 1">
+          </div>
+          <div class="carousel-item">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.yto86Svok0V9FtBff74AtQAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" class="d-block w-100" alt="Birthday 2">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselBirthday" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselBirthday" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <h3 class="fw-bold">Birthday Parties</h3>
+      <p class="text-muted">From kids’ themed parties to elegant adult celebrations, we organize birthdays that bring joy and laughter. Our decorations, catering, and entertainment ensure every guest leaves with a smile.</p>
+    </div>
+  </div>
+
+  <!-- Corporate Event -->
+  <div class="row align-items-center g-4 mb-5">
+    <div class="col-lg-6">
+      <div id="carouselCorporate" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://tse1.explicit.bing.net/th/id/OIP.LLGyIcjaMXFHZnsgb0gwrQHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" class="d-block w-100" alt="Corporate 1">
+          </div>
+          <div class="carousel-item">
+            <img src="https://i.pinimg.com/originals/45/64/1d/45641de422a10bd1e98bc57fa418a3e0.jpg" class="d-block w-100" alt="Corporate 2">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselCorporate" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselCorporate" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <h3 class="fw-bold">Corporate Events</h3>
+      <p class="text-muted">Be it conferences, seminars, or product launches, Room-Era offers state-of-the-art facilities with modern audio-visual setups, ensuring your business events are impactful and professional.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Premium Services Section -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title text-center">Our Premium Services</h2>
+    <div class="row g-4">
+
+      <!-- Catering -->
+      <div class="col-md-3">
+        <div class="service-card">
+          <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=500&q=80" alt="Catering">
+          <div class="icon-box"><i class="fas fa-utensils"></i></div>
+          <h5 class="fw-bold">Catering</h5>
+          <p class="text-muted">Exquisite multi-cuisine menus crafted by our chefs. Buffet, live counters, and customized desserts ensure every guest enjoys a culinary delight.</p>
+        </div>
+      </div>
+
+      <!-- Decorations -->
+      <div class="col-md-3">
+        <div class="service-card">
+          <img src="https://www.glamorous-design.org/wp-content/uploads/2024/01/1706197470.jpg" alt="Decorations">
+          <div class="icon-box"><i class="fas fa-gem"></i></div>
+          <h5 class="fw-bold">Decorations</h5>
+          <p class="text-muted">Elegant themes, floral arrangements, luxurious stage setups & lighting, tailored perfectly to your event style.</p>
+        </div>
+      </div>
+
+      <!-- Faculty & Staff -->
+      <div class="col-md-3">
+        <div class="service-card">
+          <img src="https://t4.ftcdn.net/jpg/05/93/78/61/360_F_593786156_CylOEtvTGbf46QsrHGRII6QgDxoAPPKD.jpg" alt="Staff">
+          <div class="icon-box"><i class="fas fa-user-tie"></i></div>
+          <h5 class="fw-bold">Faculty & Staff</h5>
+          <p class="text-muted">Professional managers and trained staff supervise every detail, ensuring a seamless, stress-free event experience.</p>
+        </div>
+      </div>
+
+      <!-- Entertainment -->
+      <div class="col-md-3">
+        <div class="service-card">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=500&q=80" alt="Entertainment">
+          <div class="icon-box"><i class="fas fa-music"></i></div>
+          <h5 class="fw-bold">Entertainment</h5>
+          <p class="text-muted">Live music, DJs, cultural performances, and interactive shows designed to captivate and entertain your guests.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-5 text-center text-white" style="background:linear-gradient(90deg,#0d6efd,#0dcaf0)">
+  <div class="container">
+    <h2 class="fw-bold mb-3">Host Your Next Event at Room-Era</h2>
+    <p class="mb-4">Make your celebrations extraordinary with our premium event management.</p>
+    <a href="booking.html" class="btn btn-light px-4">Book Event Now</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container text-center">
+    <p>© 2025 Room-Era Hotel. All rights reserved.</p>
+    <p>
+      <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> | <a href="#">Contact</a>
+    </p>
+    <div class="d-flex justify-content-center gap-3 mt-3">
+      <a href="#" aria-label="Facebook" class="text-decoration-none"><img src="https://img.icons8.com/ios-filled/24/ffffff/facebook--v1.png"/></a>
+      <a href="#" aria-label="Twitter" class="text-decoration-none"><img src="https://img.icons8.com/ios-filled/24/ffffff/twitter.png"/></a>
+      <a href="#" aria-label="Instagram" class="text-decoration-none"><img src="https://img.icons8.com/ios-filled/24/ffffff/instagram-new.png"/></a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+

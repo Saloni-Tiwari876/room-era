@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hotel Gallery</title>
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Lightbox CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/lightbox2@2.11.3/dist/css/lightbox.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+
+    .gallery-title {
+      text-align: center;
+      margin: 50px 0 30px;
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: #343a40;
+    }
+
+    .gallery-image {
+      margin-bottom: 30px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .image-caption {
+      padding: 10px;
+      text-align: center;
+      background-color: white;
+      font-weight: 500;
+    }
+
+    img {
+      transition: transform 0.3s;
+    }
+
+    img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Room-Era</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+      aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Overview</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+        <li class="nav-item"><a class="nav-link" href="events.html">Event</a></li>
+        <li class="nav-item"><a class="nav-link" href="extraservices.html">Extra Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contactus.html">Contact Us</a></li>
+        <li class="nav-item">
+          <a class="btn btn-primary ms-lg-3" href="booking.html" style="white-space: nowrap;">Book Now</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <div class="container">
+    <h1 class="gallery-title">Our Hotel Gallery</h1>
+
+    <div class="row">
+
+      <!-- Front View -->
+      <div class="col-md-4 gallery-image">
+        <a href="https://tse3.mm.bing.net/th/id/OIP.e-HWIfjqkZQk5zKUQwTv4QAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" data-lightbox="hotel" data-title="Hotel Front View">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.e-HWIfjqkZQk5zKUQwTv4QAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid" alt="Front View">
+        </a>
+        <div class="image-caption">Front View of Our Luxurious Hotel</div>
+      </div>
+
+      <!-- Back View -->
+      <div class="col-md-4 gallery-image">
+        <a href="https://source.unsplash.com/800x600/?hotel,back" data-lightbox="hotel" data-title="Hotel Back View">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.7EId9DmNaZ0SpQ0GpDvy-wHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid" alt="Back View">
+        </a>
+        <div class="image-caption">Backside Landscape and Garden Area</div>
+      </div>
+
+      <!-- Pool View -->
+      <div class="col-md-4 gallery-image">
+        <a href="https://source.unsplash.com/800x600/?hotel,pool" data-lightbox="hotel" data-title="Swimming Pool">
+          <img src="https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/charles-cunniffe-architects-portfolio-exteriors-1495684797-38224-1529683518.jpg" class="img-fluid" alt="Pool View">
+        </a>
+        <div class="image-caption">Luxurious Swimming Pool Area</div>
+      </div>
+
+      <!-- Hall -->
+      <div class="col-md-4 gallery-image">
+        <a href="https://source.unsplash.com/800x600/?hotel,hall" data-lightbox="hotel" data-title="Banquet Hall">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.j81W0n40uL282WcF3pVyhAHaE7?rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid" alt="Banquet Hall">
+        </a>
+        <div class="image-caption">Spacious and Elegant Banquet Hall</div>
+      </div>
+
+      <!-- Decoration -->
+      <div class="col-md-4 gallery-image">
+        <a href="https://source.unsplash.com/800x600/?hotel,decoration" data-lightbox="hotel" data-title="Hotel Decoration">
+          <img src="https://th.bing.com/th/id/R.4393820c60dc5090619c6f63fb010ff8?rik=hNNu9ACsFI2vkQ&riu=http%3a%2f%2fwww.eventsindemand.com%2fwp-content%2fuploads%2f2013%2f03%2fdecor-11.jpg&ehk=E8T2NgEQpbU6M08rCYSyjCgU8F0LGnzSbAJ7JPCzEp4%3d&risl=&pid=ImgRaw&r=0" class="img-fluid" alt="Decoration">
+        </a>
+        <div class="image-caption">Beautiful Interior & Event Decoration</div>
+      </div>
+
+      <!-- Room View -->
+      <div class="col-md-4 gallery-image">
+        <a href="https://source.unsplash.com/800x600/?hotel,room" data-lightbox="hotel" data-title="Luxury Room">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.hnC9m3mVPTuskjKr0UzLnQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid" alt="Room View">
+        </a>
+        <div class="image-caption">Luxury Room with Modern Amenities</div>
+      </div>
+
+    </div>
+  </div>
+
+ <!-- Modal -->
+  <div class="modal fade" id="lightbox" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-transparent border-0">
+        <button type="button" class="btn-close ms-auto m-2" data-bs-dismiss="modal" aria-label="Close"></button>
+        <img id="bigImage" src="" class="w-100 rounded-3" alt="Full Size Image">
+      </div>
+    </div>
+  </div>
+  <!-- Footer -->
+<footer>
+  <div class="container text-center">
+    <p>© 2025 Room-Era Hotel. All rights reserved.</p>
+    <p>
+      <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> | <a href="#">Contact</a>
+    </p>
+    <div class="d-flex justify-content-center gap-3 mt-3">
+      <a href="#" aria-label="Facebook" class="text-decoration-none"><img src="https://img.icons8.com/ios-filled/24/ffffff/facebook--v1.png"/></a>
+      <a href="#" aria-label="Twitter" class="text-decoration-none"><img src="https://img.icons8.com/ios-filled/24/ffffff/twitter.png"/></a>
+      <a href="#" aria-label="Instagram" class="text-decoration-none"><img src="https://img.icons8.com/ios-filled/24/ffffff/instagram-new.png"/></a>
+    </div>
+  </div>
+</footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    const container = document.querySelector('.container');
+    const modal = document.getElementById('lightbox');
+    const bigImage = document.getElementById('bigImage');
+
+    // Gallery image click event
+    document.querySelectorAll('.gallery-img').forEach(img => {
+      img.addEventListener('click', function () {
+        bigImage.src = this.getAttribute('data-img');
+        bigImage.alt = this.alt;
+      });
+    });
+
+    // Blur background on modal show
+    modal.addEventListener('show.bs.modal', () => {
+      container.classList.add('blur-background');
+    });
+
+    // Remove blur on modal hide
+    modal.addEventListener('hidden.bs.modal', () => {
+      container.classList.remove('blur-background');
+    });
+  </script>
+
+
+  
+</body>
+</html>

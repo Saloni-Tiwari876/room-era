@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Room-Era Hotel Rooms</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f9f9f9;
+    }
+    .hero {
+      background: url('https://png.pngtree.com/thumb_back/fw800/background/20240522/pngtree-abstract-blur-hotel-lobby-image_15683829.jpg') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+    }
+    .room-card img {
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px 10px 0 0;
+    }
+    .room-card {
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .room-card:hover {
+      transform: translateY(-5px);
+    }
+    .testimonial {
+      background-color: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+  </style>
+</head>
+<body>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Room-Era</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+      aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Overview</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+        <li class="nav-item"><a class="nav-link" href="events.html">Event</a></li>
+        <li class="nav-item"><a class="nav-link" href="extraservices.html">Extra Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contactus.html">Contact Us</a></li>
+        <li class="nav-item">
+          <a class="btn btn-primary ms-lg-3" href="booking.html" style="white-space: nowrap;">Book Now</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1 class="display-4 fw-bold">Welcome to Room-Era Hotel</h1>
+    <p class="lead">Luxury, comfort, and top-class hospitality at your service</p>
+  </section>
+
+  <!-- Hotel Description -->
+  <section class="container my-5">
+    <div class="text-center">
+      <h2>About Room-Era</h2>
+      <p class="text-muted">Room-Era Hotel is more than just a place to stay – it’s a destination where comfort meets elegance. Located in the heart of the city, our hotel combines modern design with warm hospitality. Guests can enjoy spacious rooms, a variety of dining options, a swimming pool, fitness center, and spa facilities. Whether you’re here for business or leisure, we make sure every detail is taken care of – from luxury bedding to personalized concierge service. At Room-Era, we believe in creating memorable experiences that make you feel at home, yet indulged in the finest comforts. With breathtaking city views, easy access to attractions, and unmatched service, Room-Era is the perfect choice for travelers who value quality and care.</p>
+    </div>
+  </section>
+
+  <!-- Rooms Section -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Our Rooms</h2>
+    <div class="row g-4">
+      <!-- Room Card 1 -->
+      <div class="col-md-4">
+        <div class="card room-card">
+          <img src="https://cdn.marriottnetwork.com/uploads/sites/23/2022/08/Mountain-View-Deluxe-King2-788x650.jpg" class="card-img-top" alt="Deluxe Room">
+          <div class="card-body">
+            <h5 class="card-title">Deluxe Room</h5>
+            <p class="card-text">₹4500 / night</p>
+            <p>⭐⭐⭐⭐☆ (4.5)</p>
+            <p class="text-muted">Spacious and stylish room with king-size bed, Wi-Fi, and free breakfast.</p>
+            <a href="#booking" class="btn btn-primary">Book Now</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Room Card 2 -->
+      <div class="col-md-4">
+        <div class="card room-card">
+          <img src="https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/21/2016/06/21042937/Executive-Suite-12.jpg" class="card-img-top" alt="Executive Suite">
+          <div class="card-body">
+            <h5 class="card-title">Executive Suite</h5>
+            <p class="card-text">₹7000 / night</p>
+            <p>⭐⭐⭐⭐⭐ (5.0)</p>
+            <p class="text-muted">Luxury suite with balcony, city view, minibar, and 24/7 service.</p>
+            <a href="#booking" class="btn btn-primary">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Room Card 3 -->
+      <div class="col-md-4">
+        <div class="card room-card">
+          <img src="https://st.hzcdn.com/simgs/pictures/family-rooms/new-home-wayzata-mn-14-lecy-bros-homes-and-remodeling-img~d411bd4206e86ee4_14-6092-1-66fd2b1.jpg" class="card-img-top" alt="Family Room">
+          <div class="card-body">
+            <h5 class="card-title">Family Room</h5>
+            <p class="card-text">₹6000 / night</p>
+            <p>⭐⭐⭐⭐☆ (4.3)</p>
+            <p class="text-muted">Comfortable family room with two queen beds and kid-friendly amenities.</p>
+            <a href="#booking" class="btn btn-primary">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Room Card 4 -->
+      <div class="col-md-4">
+        <div class="card room-card">
+          <img src="https://media-cdn.holidaycheck.com/w_1280,h_720,c_fit,q_auto,f_auto/ugc/images/fe2f40c4-cbd3-3844-85ac-2e547f45983a" class="card-img-top" alt="Premium Suite">
+          <div class="card-body">
+            <h5 class="card-title">Premium Suite</h5>
+            <p class="card-text">₹8500 / night</p>
+            <p>⭐⭐⭐⭐⭐ (4.9)</p>
+            <p class="text-muted">Elegant suite with lounge, jacuzzi, king-size bed, and premium access.</p>
+            <a href="#booking" class="btn btn-primary">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Room Card 5 -->
+      <div class="col-md-4">
+        <div class="card room-card">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.w8L-cD3Yfo290Oqu6wbQGQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Single Room">
+          <div class="card-body">
+            <h5 class="card-title">Single Room</h5>
+            <p class="card-text">₹3000 / night</p>
+            <p>⭐⭐⭐⭐ (4.2)</p>
+            <p class="text-muted">Cozy option for solo travelers with bed, work desk, and free Wi-Fi.</p>
+            <a href="#booking" class="btn btn-primary">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Room Card 6 -->
+      <div class="col-md-4">
+        <div class="card room-card">
+          <img src="https://croatia-exclusive.com/storage/app/uploads/public/643/59b/bd9/64359bbd95cf4593472387.jpg" class="card-img-top" alt="Luxury Villa">
+          <div class="card-body">
+            <h5 class="card-title">Luxury Villa</h5>
+            <p class="card-text">₹12000 / night</p>
+            <p>⭐⭐⭐⭐⭐ (5.0)</p>
+            <p class="text-muted">Private villa with pool, garden, living area, and world-class amenities.</p>
+            <a href="#booking" class="btn btn-primary">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Guest Testimonials -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">What Our Guests Say</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="testimonial">
+          <p>“Room-Era gave us the best holiday experience. The staff was welcoming and the rooms were luxurious. Highly recommended!”</p>
+          <h6>- Aditi Sharma</h6>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial">
+          <p>“I stayed here during a business trip and everything from Wi-Fi to room service was perfect. I’ll definitely come again.”</p>
+          <h6>- Rajesh Verma</h6>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial">
+          <p>“The location is amazing and the view from my suite was breathtaking. Loved the food and hospitality.”</p>
+          <h6>- Priya Mehta</h6>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+  <section class="container my-5" id="booking">
+    <h2 class="text-center mb-4">Book Your Stay at Room-Era</h2>
+    <form class="row g-3">
+      <div class="col-md-4">
+        <label class="form-label">Check-in</label>
+        <input type="date" class="form-control" required>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label">Check-out</label>
+        <input type="date" class="form-control" required>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label">Guests</label>
+        <input type="number" class="form-control" min="1" value="1" required>
+      </div>
+      <div class="col-12 text-center">
+        <button type="submit" class="btn btn-success btn-lg">Confirm Booking</button>
+      </div>
+    </form>
+  </section>
+
+<!-- Footer -->
+<footer>
+  <div class="container text-center">
+    <p>© 2025 Room-Era Hotel. All rights reserved.</p>
+    <p>
+      <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> | <a href="#">Contact</a>
+    </p>
+    <div class="d-flex justify-content-center gap-3 mt-3">
+      <a href="#" aria-label="Facebook" class="text-decoration-none"><img src="https://img.icons8.com/ios-filled/24/ffffff/facebook--v1.png"/></a>
+      <a href="#" aria-label="Twitter" class="text-decoration-none"><img src="https://img.icons8.com/ios-filled/24/ffffff/twitter.png"/></a>
+      <a href="#" aria-label="Instagram" class="text-decoration-none"><img src="https://img.icons8.com/ios-filled/24/ffffff/instagram-new.png"/></a>
+    </div>
+  </div>
+</footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Room‑Era — Extra Services</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    :root{--brand:#0d6efd;--accent:#0dcaf0;--muted:#6c757d}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;background:#f8fafc;color:#1f2937}
+    .hero{background-image:url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1600&q=60');background-size:cover;background-position:center;color:white}
+    .glass{background:rgba(255,255,255,0.85);backdrop-filter: blur(6px)}
+    .service-card{transition:transform .22s ease, box-shadow .22s ease}
+    .service-card:hover{transform:translateY(-6px);box-shadow:0 12px 28px rgba(16,24,40,.12)}
+    .icon-circle{width:64px;height:64px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(180deg,var(--brand),var(--accent));color:#fff;font-size:1.5rem}
+    .testimonial{background:#fff;border-radius:.75rem;padding:1rem;box-shadow:0 8px 20px rgba(15,23,42,.04)}
+    .form-card{background:linear-gradient(180deg,#ffffff,#f7fbfd);border-radius:.75rem;padding:1.25rem}
+    footer{background:#0f1724;color:#cbd5e1}
+    @media (min-width:992px){.hero .lead{max-width:60%}}
+  </style>
+</head>
+<body>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Room-Era</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+      aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Overview</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+        <li class="nav-item"><a class="nav-link" href="events.html">Event</a></li>
+        <li class="nav-item"><a class="nav-link" href="extraservices.html">Extra Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contactus.html">Contact Us</a></li>
+        <li class="nav-item">
+          <a class="btn btn-primary ms-lg-3" href="booking.html" style="white-space: nowrap;">Book Now</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Hero -->
+  <header class="hero py-6">
+    <div class="container py-5 text-white">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <h1 class="display-5 fw-bold">Enhance your stay with Room‑Era services</h1>
+          <p class="lead mt-3">From spa retreats to private dining and seamless transfers — choose premium services that make your trip effortless and memorable.</p>
+          <div class="mt-4">
+            <a href="#services" class="btn btn-primary btn-lg me-2">Explore Services</a>
+            <a href="booking.html" class="btn btn-outline-light btn-lg">Book a Service</a>
+          </div>
+        </div>
+       
+      </div>
+    </div>
+  </header>
+
+  <!-- Services Grid -->
+  <section id="services" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Our Extra Services</h2>
+        <p class="text-muted">Handpicked experiences to suit every mood — relaxation, celebration, exploration.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="p-4 bg-white rounded service-card h-100">
+            <div class="d-flex align-items-start gap-3 mb-3">
+              <div class="icon-circle"><i class="bi bi-heart-pulse"></i></div>
+              <div>
+                <h5 class="mb-1">Spa & Massage</h5>
+                <p class="small text-muted mb-0">Therapeutic massages, aromatherapy and personalised spa packages.</p>
+              </div>
+            </div>
+            <p class="small text-muted">Book a 60 / 90 / 120 minute session. Option for couples and in-room treatments.</p>
+            <div class="mt-3"><button class="btn btn-sm btn-outline-primary select-service" data-service='{"id":"spa","name":"Spa & Massage","price":2500}'>Select</button></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="p-4 bg-white rounded service-card h-100">
+            <div class="d-flex align-items-start gap-3 mb-3">
+              <div class="icon-circle"><i class="bi bi-egg-fried"></i></div>
+              <div>
+                <h5 class="mb-1">Private Dining</h5>
+                <p class="small text-muted mb-0">Romantic candlelight dinners or private family feasts with a curated menu.</p>
+              </div>
+            </div>
+            <p class="small text-muted">Chef-curated menus, wine pairing and table decor options available.</p>
+            <div class="mt-3"><button class="btn btn-sm btn-outline-primary select-service" data-service='{"id":"dining","name":"Private Dining","price":4500}'>Select</button></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="p-4 bg-white rounded service-card h-100">
+            <div class="d-flex align-items-start gap-3 mb-3">
+              <div class="icon-circle"><i class="bi bi-car-front"></i></div>
+              <div>
+                <h5 class="mb-1">Airport Transfer</h5>
+                <p class="small text-muted mb-0">Comfortable pick-up & drop in premium vehicles — punctual and courteous drivers.</p>
+              </div>
+            </div>
+            <p class="small text-muted">Meet-and-greet available. Child seat on request.</p>
+            <div class="mt-3"><button class="btn btn-sm btn-outline-primary select-service" data-service='{"id":"transfer","name":"Airport Transfer","price":1200}'>Select</button></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="p-4 bg-white rounded service-card h-100">
+            <div class="d-flex align-items-start gap-3 mb-3">
+              <div class="icon-circle"><i class="bi bi-birthday-cake"></i></div>
+              <div>
+                <h5 class="mb-1">Celebration Packages</h5>
+                <p class="small text-muted mb-0">Decor, cake, and tailored surprises for birthdays & anniversaries.</p>
+              </div>
+            </div>
+            <p class="small text-muted">Multiple themes and add-ons available.</p>
+            <div class="mt-3"><button class="btn btn-sm btn-outline-primary select-service" data-service='{"id":"celebration","name":"Celebration Package","price":3500}'>Select</button></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="p-4 bg-white rounded service-card h-100">
+            <div class="d-flex align-items-start gap-3 mb-3">
+              <div class="icon-circle"><i class="bi bi-person-check"></i></div>
+              <div>
+                <h5 class="mb-1">Babysitting</h5>
+                <p class="small text-muted mb-0">Trusted caregivers for a safe and fun time for kids.</p>
+              </div>
+            </div>
+            <p class="small text-muted">Certified staff with background checks. Hourly and half-day rates.</p>
+            <div class="mt-3"><button class="btn btn-sm btn-outline-primary select-service" data-service='{"id":"babysit","name":"Babysitting","price":500}'>Select</button></div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="p-4 bg-white rounded service-card h-100">
+            <div class="d-flex align-items-start gap-3 mb-3">
+              <div class="icon-circle"><i class="bi bi-binoculars"></i></div>
+              <div>
+                <h5 class="mb-1">City Tours</h5>
+                <p class="small text-muted mb-0">Curated half-day and full-day sightseeing with local guides.</p>
+              </div>
+            </div>
+            <p class="small text-muted">Flexible itineraries with options for food, culture and nature lovers.</p>
+            <div class="mt-3"><button class="btn btn-sm btn-outline-primary select-service" data-service='{"id":"tour","name":"City Tour","price":2000}'>Select</button></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Carousel -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <h3 class="fw-bold">A glimpse of our experiences</h3>
+          <p class="text-muted">High-quality facilities and moments curated for your comfort.</p>
+          <div class="mt-3">
+            <div id="serviceCarousel" class="carousel slide" data-bs-ride="carousel">
+              <div class="carousel-inner rounded shadow-sm overflow-hidden">
+                <div class="carousel-item active">
+                  <img src="https://tse2.mm.bing.net/th/id/OIP.DpO69kIllXpLEkFsUdqrDwHaE7?rs=1&pid=ImgDetMain&o=7&rm=3" class="d-block w-100" alt="Spa">
+                </div>
+                <div class="carousel-item">
+                  <img src="https://tse2.mm.bing.net/th/id/OIP.dQlhYUkJGYISCWFv7wgXEQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" class="d-block w-100" alt="Dining">
+                </div>
+                <div class="carousel-item">
+                  <img src="https://i.pinimg.com/originals/56/78/14/567814afc12c527b5817cbdc5a9b3306.jpg" class="d-block w-100" alt="Airport Transfer">
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#serviceCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#serviceCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="form-card">
+            <h5 class="fw-bold">Quick Service Booking</h5>
+            <p class="small text-muted">Select a service, choose date & time, and we'll confirm availability.</p>
+            <form id="serviceForm" class="mt-3">
+              <div class="mb-2">
+                <label class="form-label">Service</label>
+                <select id="serviceSelect" class="form-select" required>
+                  <option value="">Choose a service</option>
+                </select>
+              </div>
+              <div class="row g-2">
+                <div class="col-6">
+                  <label class="form-label">Date</label>
+                  <input type="date" id="serviceDate" class="form-control" required />
+                </div>
+                <div class="col-6">
+                  <label class="form-label">Time</label>
+                  <input type="time" id="serviceTime" class="form-control" required />
+                </div>
+              </div>
+              <div class="mb-2 mt-2">
+                <label class="form-label">Guests / Pax</label>
+                <input type="number" id="servicePax" class="form-control" min="1" value="1" />
+              </div>
+              <div class="mb-2">
+                <label class="form-label">Your Name</label>
+                <input type="text" id="serviceName" class="form-control" required />
+              </div>
+              <div class="mb-2">
+                <label class="form-label">Phone / Email</label>
+                <input type="text" id="serviceContact" class="form-control" placeholder="Phone or email" required />
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <div class="text-muted small" id="servicePrice">Price: —</div>
+                <div>
+                  <button type="submit" class="btn btn-primary">Request Booking</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h3 class="fw-bold">What our guests say</h3>
+        <p class="text-muted">Real reviews from guests who used our services.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="testimonial">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" class="rounded-circle" width="48" alt="">
+              <div>
+                <strong>Priya R.</strong>
+                <div class="small text-muted">Stayed Oct 2025</div>
+              </div>
+            </div>
+            <p class="small text-muted mb-0">"The spa experience was world-class. The therapist was professional and the in-room option made our anniversary truly special."</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="testimonial">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <img src="https://randomuser.me/api/portraits/men/36.jpg" class="rounded-circle" width="48" alt="">
+              <div>
+                <strong>Rahul S.</strong>
+                <div class="small text-muted">Stayed Sep 2025</div>
+              </div>
+            </div>
+            <p class="small text-muted mb-0">"Private dining was flawless — food, presentation and privacy. Highly recommended for celebrations."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- Footer -->
+<footer>
+  <div class="container text-center">
+    <p>© 2025 Room-Era Hotel. All rights reserved.</p>
+    <p>
+      <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> | <a href="contactus.html">Contact</a>
+    </p>
+    <div class="d-flex justify-content-center gap-3 mt-3">
+      <a href="#" aria-label="Facebook" class="text-decoration-none"><img src="https://img.icons8.com/ios-filled/24/ffffff/facebook--v1.png"/></a>
+      <a href="#" aria-label="Twitter" class="text-decoration-none"><img src="https://img.icons8.com/ios-filled/24/ffffff/twitter.png"/></a>
+      <a href="#" aria-label="Instagram" class="text-decoration-none"><img src="https://img.icons8.com/ios-filled/24/ffffff/instagram-new.png"/></a>
+    </div>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      // gather service options from buttons
+      const serviceButtons = Array.from(document.querySelectorAll('.select-service'));
+      const serviceSelect = document.getElementById('serviceSelect');
+      const servicePrice = document.getElementById('servicePrice');
+      const serviceForm = document.getElementById('serviceForm');
+
+      const services = {};
+      serviceButtons.forEach(btn => {
+        try{
+          const s = JSON.parse(btn.getAttribute('data-service'));
+          services[s.id] = s;
+        }catch(e){/* ignore */}
+      });
+
+      // populate select
+      Object.values(services).forEach(s =>{
+        const opt = document.createElement('option'); opt.value = s.id; opt.textContent = s.name; serviceSelect.appendChild(opt);
+      });
+
+      function updatePrice(){
+        const s = services[serviceSelect.value];
+        servicePrice.textContent = s ? ('Price: ' + new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:0}).format(s.price)) : 'Price: —';
+      }
+
+      // pre-select first service if available
+      if(Object.keys(services).length>0){ serviceSelect.value = Object.keys(services)[0]; updatePrice(); }
+
+      serviceSelect.addEventListener('change', updatePrice);
+
+      // quick select when clicking service card button
+      serviceButtons.forEach(btn=>btn.addEventListener('click', ()=>{
+        const id = JSON.parse(btn.getAttribute('data-service')).id;
+        serviceSelect.value = id; updatePrice();
+        document.getElementById('serviceDate').focus();
+      }));
+
+      // form submit -> save to localStorage (demo)
+      serviceForm.addEventListener('submit', function(e){
+        e.preventDefault();
+        const sid = serviceSelect.value; if(!sid){ alert('Please select a service.'); return; }
+        const s = services[sid];
+        const date = document.getElementById('serviceDate').value;
+        const time = document.getElementById('serviceTime').value;
+        const pax = Number(document.getElementById('servicePax').value) || 1;
+        const name = document.getElementById('serviceName').value.trim();
+        const contact = document.getElementById('serviceContact').value.trim();
+        if(!date || !time || !name || !contact){ alert('Please fill all required fields.'); return; }
+
+        const booking = { id: 'SVC' + Date.now(), service: s, date, time, pax, name, contact };
+        const store = JSON.parse(localStorage.getItem('roomera_services') || '[]');
+        store.push(booking); localStorage.setItem('roomera_services', JSON.stringify(store));
+
+        // show simple confirmation
+        alert('Service request sent! Reference: ' + booking.id + '\nWe will contact you to confirm availability.');
+        serviceForm.reset(); updatePrice();
+      });
+
+    });
+  </script>
+</body>
+</html>

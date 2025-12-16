@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Room-Era - Hotel Booking</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{--brand:#0d6efd;--muted:#6c757d}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+    .hero{background-image:url('https://img.freepik.com/premium-photo/abstract-blur-luxury-hotel-lobby-background_1339-98449.jpg?w=2000');background-size:cover;background-position:center;color:black}
+    .glass{background:rgba(255,255,255,0.85);backdrop-filter: blur(6px)}
+    .room-card img{height:200px;object-fit:cover;border-top-left-radius:.5rem;border-top-right-radius:.5rem}
+    .room-card .card-body{padding:1.25rem}
+    footer{background:#f8f9fa}
+    .btn-primary-merge{background:linear-gradient(90deg,#0d6efd,#0dcaf0);border:none;color:#fff;font-weight:500}
+    .btn-primary-merge:hover{background:linear-gradient(90deg,#0b5ed7,#0aa2c0)}
+    @media (min-width:992px){.booking-col{position:sticky;top:100px}}
+  </style>
+</head>
+<body>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Room-Era</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+      aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Overview</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+        <li class="nav-item"><a class="nav-link" href="events.html">Event</a></li>
+        <li class="nav-item"><a class="nav-link" href="extraservices.html">Extra Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contactus.html">Contact Us</a></li>
+        <li class="nav-item">
+          <a class="btn btn-primary ms-lg-3" href="booking.html" style="white-space: nowrap;">Book Now</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero py-5">
+    <div class="container py-5 text-center">
+      <h1 class="display-4 fw-bold">Welcome to Room-Era</h1>
+      <p class="lead" >Find your perfect room and book your stay with ease.</p>
+      <a href="rooms.html" class="btn btn-primary-merge btn-lg px-5">Explore Rooms</a>
+    </div>
+  </header>
+
+  <!-- Rooms Listing -->
+  <section id="rooms" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Choose Your Room</h2>
+        <p class="text-muted">Stylish, comfortable and designed for every kind of traveler.</p>
+      </div>
+      <div class="row g-4">
+        <!-- Deluxe Room -->
+        <div class="col-12">
+          <div class="card room-card flex-row shadow-sm">
+            <img src="https://cdn.marriottnetwork.com/uploads/sites/23/2022/08/Mountain-View-Deluxe-King2-788x650.jpg" alt="Deluxe Room" class="w-50">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="card-title">Deluxe Room</h4>
+                <p class="text-muted mb-2">Spacious King bed, modern design, free Wi-Fi and breakfast.</p>
+                <h5 class="fw-bold">₹4,500 <small class="text-muted">/ night</small></h5>
+              </div>
+              <button class="btn btn-primary-merge align-self-start select-room" data-room='{"id":"deluxe","name":"Deluxe Room","price":4500}'>Book Now</button>
+            </div>
+          </div>
+        </div>
+        <!-- Family Suite -->
+        <div class="col-12">
+          <div class="card room-card flex-row shadow-sm">
+            <img src="https://st.hzcdn.com/simgs/pictures/family-rooms/new-home-wayzata-mn-14-lecy-bros-homes-and-remodeling-img~d411bd4206e86ee4_14-6092-1-66fd2b1.jpg" alt="Family Suite" class="w-50">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="card-title">Family Suite</h4>
+                <p class="text-muted mb-2">Two Queen beds, living space and complimentary breakfast.</p>
+                <h5 class="fw-bold">₹9,000 <small class="text-muted">/ night</small></h5>
+              </div>
+              <button class="btn btn-primary-merge align-self-start select-room" data-room='{"id":"family","name":"Family Suite","price":7200}'>Book Now</button>
+            </div>
+          </div>
+        </div>
+        <!-- Single Cozy -->
+        <div class="col-12">
+          <div class="card room-card flex-row shadow-sm">
+            <img src="https://winhotelsgroup.nl/properties/hotel-notting-hill/images/rooms/single-deluxe-room/single-deluxe-room-1.jpg" alt="Single Cozy" class="w-50">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="card-title">Single Cozy</h4>
+                <p class="text-muted mb-2">Perfect for solo travelers — compact and comfortable stay.</p>
+                <h5 class="fw-bold">₹3,000 <small class="text-muted">/ night</small></h5>
+              </div>
+              <button class="btn btn-primary-merge align-self-start select-room" data-room='{"id":"single","name":"Single Cozy","price":2200}'>Book Now</button>
+            </div>
+          </div>
+        </div>
+<!-- Premium Suite -->
+        <div class="col-12">
+          <div class="card room-card flex-row shadow-sm">
+            <img src="https://media-cdn.holidaycheck.com/w_1280,h_720,c_fit,q_auto,f_auto/ugc/images/fe2f40c4-cbd3-3844-85ac-2e547f45983a" alt="Premium Suite" class="w-50">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="card-title">Premium Suite</h4>
+                <p class="text-muted mb-2">Elegant suite with lounge, jacuzzi, king-size bed, and premium access.</p>
+                <h5 class="fw-bold">₹8,500 <small class="text-muted">/ night</small></h5>
+              </div>
+              <button class="btn btn-primary-merge align-self-start select-room" data-room='{"id":"premium","name":"Premium Suite","price":2200}'>Book Now</button>
+            </div>
+          </div>
+        </div>
+<!-- Executive Suite -->
+        <div class="col-12">
+          <div class="card room-card flex-row shadow-sm">
+            <img src="https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/21/2016/06/21042937/Executive-Suite-12.jpg" alt="Executive Suite" class="w-50">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="card-title">Executive Suite</h4>
+                <p class="text-muted mb-2">Perfect for solo travelers — compact and comfortable stay.</p>
+                <h5 class="fw-bold">₹7,000 <small class="text-muted">/ night</small></h5>
+              </div>
+              <button class="btn btn-primary-merge align-self-start select-room" data-room='{"id":"excutive","name":"Executive Suite","price":2200}'>Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Luxury Villa -->
+        <div class="col-12">
+          <div class="card room-card flex-row shadow-sm">
+            <img src="https://croatia-exclusive.com/storage/app/uploads/public/643/59b/bd9/64359bbd95cf4593472387.jpg" alt="Luxury Villa" class="w-50">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <h4 class="card-title">Luxury Villa</h4>
+                <p class="text-muted mb-2">Private villa with pool, garden, living area, and world-class amenities.</p>
+                <h5 class="fw-bold">₹12,000 <small class="text-muted">/ night</small></h5>
+              </div>
+              <button class="btn btn-primary-merge align-self-start select-room" data-room='{"id":"luxury","name":"Luxury Villa","price":2200}'>Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+  <section id="booking" class="py-5">
+    <div class="container">
+      <div class="row">
+        <!-- Booking Form -->
+        <div class="col-lg-7">
+          <h3 class="fw-bold">Complete Your Booking</h3>
+          <form id="bookingForm" class="card card-body shadow-sm mt-3">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Full Name</label>
+                <input type="text" id="name" class="form-control" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email</label>
+                <input type="email" id="email" class="form-control" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Phone</label>
+                <input type="tel" id="phone" class="form-control" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Room Selected</label>
+                <input type="text" id="roomSelected" class="form-control" readonly required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Check-in</label>
+                <input type="date" id="checkin" class="form-control" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Check-out</label>
+                <input type="date" id="checkout" class="form-control" required>
+              </div>
+              <div class="col-12 text-end">
+                <button type="submit" class="btn btn-primary-merge">Confirm Booking</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+    
+      </div>
+    </div>
+  </section>
+
+   <!-- Footer -->
+<footer>
+  <div class="container text-center">
+    <p>© 2025 Room-Era Hotel. All rights reserved.</p>
+    <p>
+      <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> | <a href="contactus.html">Contact</a>
+    </p>
+    <div class="d-flex justify-content-center gap-3 mt-3">
+      <a href="#" aria-label="Facebook" class="text-decoration-none"><img src="https://img.icons8.com/ios-filled/24/ffffff/facebook--v1.png"/></a>
+      <a href="#" aria-label="Twitter" class="text-decoration-none"><img src="https://img.icons8.com/ios-filled/24/ffffff/twitter.png"/></a>
+      <a href="#" aria-label="Instagram" class="text-decoration-none"><img src="https://img.icons8.com/ios-filled/24/ffffff/instagram-new.png"/></a>
+    </div>
+  </div>
+</footer>
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const selectButtons = document.querySelectorAll('.select-room');
+    const roomSelectedInput = document.getElementById('roomSelected');
+    const sumRoom = document.getElementById('sumRoom');
+    const sumDates = document.getElementById('sumDates');
+    const sumNights = document.getElementById('sumNights');
+    const sumPrice = document.getElementById('sumPrice');
+    const sumTotal = document.getElementById('sumTotal');
+    const checkinInput = document.getElementById('checkin');
+    const checkoutInput = document.getElementById('checkout');
+    let selectedRoom = null;
+
+    // Booking Summary Update Function
+    function calcSummary() {
+      if (!selectedRoom) {
+        sumRoom.textContent = '—';
+        sumPrice.textContent = '—';
+        sumDates.textContent = '—';
+        sumNights.textContent = '—';
+        sumTotal.textContent = '—';
+        return;
+      }
+
+      const ci = checkinInput.value;
+      const co = checkoutInput.value;
+
+      sumRoom.textContent = selectedRoom.name;
+      sumPrice.textContent = '₹' + selectedRoom.price;
+
+      if (ci && co) {
+        const d1 = new Date(ci);
+        const d2 = new Date(co);
+        const diff = Math.ceil((d2 - d1) / (1000 * 60 * 60 * 24));
+
+        if (diff > 0) {
+          sumNights.textContent = diff;
+          sumDates.textContent = ci + ' → ' + co;
+          sumTotal.textContent = '₹' + (diff * selectedRoom.price);
+        } else {
+          sumDates.textContent = 'Invalid';
+          sumNights.textContent = '0';
+          sumTotal.textContent = '—';
+        }
+      } else {
+        sumDates.textContent = '—';
+        sumNights.textContent = '—';
+        sumTotal.textContent = '—';
+      }
+    }
+
+    // Room Select Button Click
+    selectButtons.forEach(btn =>
+      btn.addEventListener('click', () => {
+        selectedRoom = JSON.parse(btn.dataset.room);
+        roomSelectedInput.value = selectedRoom.name + ' (₹' + selectedRoom.price + '/night)';
+        calcSummary();
+        document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      })
+    );
+
+    // Dates Change
+    checkinInput.addEventListener('change', calcSummary);
+    checkoutInput.addEventListener('change', calcSummary);
+
+    // Booking Form Submit
+    document.getElementById('bookingForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!selectedRoom) {
+        alert('Please select a room before booking!');
+        return;
+      }
+      alert('✅ Booking Confirmed for ' + selectedRoom.name + '!');
+    });
+  </script>
+</body>
+</html>
